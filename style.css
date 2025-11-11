@@ -1,7 +1,7 @@
 :root {
-    --pink: #f14e95;
+    --pink: #f6bcd5;
     --bg: #0a0a0a;
-    --shadow: 0 2px 2px rgb(0, 0, 0/0.5);
+    --shadow: 0 2px 2px rgb(0 0 0/0.5);
 
 }
 
@@ -16,8 +16,10 @@ body {
     position: relative;
 }
 
-.hero h1, .hero h4, .hero p {
-    
+.hero h1,
+.hero h4,
+.hero p {
+    text-shadow: var(--shadow);
 }
 
 .hero h1 {
@@ -51,10 +53,74 @@ body {
     width: 100%;
     height: 100%;
     background-image: url(img/DD\ Pose\ \(57\).jpg);
+    background-position: center;
     z-index: -1;
     background-size: cover;
 }
 
+.mynavbar {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+    backdrop-filter: blur(4px);
+}
+
+.mynavbar .offcanvas {
+    height: 100vh;
+}
+
+.mynavbar .navbar-brand,
+.mynavbar .offcanvas-title {
+    font-family: 'Sacramento', cursive;
+    font-size: 3.2rem;
+    font-weight: bold;
+}
+
+.mynavbar .nav-link {
+    text-transform: uppercase;
+}
+
+
+.home {
+    background-image: url(/img/570-5703289_flower-texture-png.png);
+    background-size: cover;
+    min-height: 100vh;
+    margin-top: -6rem;
+    padding-top: 15rem;
+    padding-bottom: 5rem;
+}
+
+.home h2 {
+    color: var(--pink);
+    font-family: 'Sacramento';
+    font-size: 5rem;
+    font-weight: bold;
+    text-shadow: var(--shadow)
+}
+
+.home h3 {
+    color: #444;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.home p {
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.home .couple {
+    margin-top: 100px;
+}
+
+.home .couple h3 {
+    font-family: 'Sacramento';
+    font-size: 2.8rem;
+    color: var(--pink);
+    text-shadow: var(--shadow);
+}
+
+.home .couple img {
+    width: 100%;
+}
 
 /* Media Query */
 /* Laptop */
@@ -69,6 +135,11 @@ body {
 @media (max-width:768px) {
     html {
         font-size: 65%
+    }
+
+    .mynavbar .nav-link {
+        font-size: 2rem;
+        text-align: center;
     }
 }
 
